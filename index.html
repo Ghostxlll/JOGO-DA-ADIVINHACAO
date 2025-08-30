@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Adivinhacao</title>
+  
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <title>Jogo da Adivinhação</title>
+    <p>O jogo é bem simples, o jogador ira colocar um numero entre 1 ate 100
+        tentando adivinhar qual numero é o correto dentro de 10 tentativas.</p>
+    <p>Se voce acertar, recebra uma mensagem de vitoria.</p>
+    <p>Se voce errar ganhara uma dica se errou para mais ou menos do numero correto.</p>
+
+    <label for="numero">Numero do chute</label>
+    <input type="number" id="numero-chute" min="1" max="10">
+
+    <button id="botao-chutar">Chutar</button>
+    <button id="botao-reiniciar" style="display: none;">Reiniciar</button> <p id="mensagem"></p>
+    <p id="mensagem"></p>
+
+    <script src=script.js></script>
+
+</body>
+
+</html>

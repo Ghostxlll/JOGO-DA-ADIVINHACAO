@@ -1,0 +1,141 @@
+/*
+    --------------------------------------------------------------------------------------
+    Estilos Gerais
+    --------------------------------------------------------------------------------------
+*/
+
+/* Define a fonte e o estilo do corpo da página para uma aparência limpa e consistente */
+body {
+    font-family: 'Poppins', sans-serif;
+    /* Fundo degradê vibrante */
+    background: linear-gradient(to right, #ff9a8b, #ff6b81);
+    color: #4a4a4a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+/*
+    --------------------------------------------------------------------------------------
+    Estilos de Container e Elementos Principais
+    --------------------------------------------------------------------------------------
+*/
+
+/* Estiliza o contêiner principal do jogo */
+.jogo-container {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    /* Sombra mais suave */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    max-width: 600px;
+    width: 90%;
+    margin: 20px;
+}
+
+/* Estiliza o título principal do jogo */
+h1 {
+    /* Usa a fonte 'Bangers' para o título */
+    font-family: 'Bangers', cursive;
+    color: #333;
+    font-size: 3.5em; /* Aumentei o tamanho para a fonte se destacar mais */
+    margin-bottom: 10px;
+    text-shadow: 2px 2px #ffcc5c; /* Adiciona uma sombra para um efeito 3D */
+}
+
+/* Estiliza os parágrafos de instrução */
+p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/*
+    --------------------------------------------------------------------------------------
+    Estilos de Formulário
+    --------------------------------------------------------------------------------------
+*/
+
+/* Estiliza o campo de input */
+input[type="number"] {
+    width: 80px;
+    padding: 10px;
+    font-size: 1em;
+    border: 2px solid #ffcc5c;
+    border-radius: 5px;
+    text-align: center;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input[type="number"]:focus {
+    outline: none;
+    border-color: #ff9933;
+    /* Adiciona uma sombra suave no foco */
+    box-shadow: 0 0 8px rgba(255, 153, 51, 0.5);
+}
+
+/* Estiliza todos os botões */
+button {
+    padding: 10px 25px;
+    font-size: 1em;
+    color: #fff;
+    background-color: #28a745; /* Cor base para os botões, um verde vibrante */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: #218838;
+    /* Efeito de "apertar" */
+    transform: translateY(-2px);
+}
+
+/* Estilo para botões desabilitados */
+button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+    transform: none; /* Remove o efeito de hover */
+}
+
+/* Estilo específico para o botão de reiniciar, para destacá-lo */
+#botao-reiniciar {
+    background-color: #6c5ce7; /* Um roxo alegre */
+}
+
+#botao-reiniciar:hover {
+    background-color: #5d4cd8;
+}
+
+/*
+    --------------------------------------------------------------------------------------
+    Estilos das Mensagens do Jogo
+    --------------------------------------------------------------------------------------
+*/
+
+/* Estiliza a mensagem de feedback do jogo */
+#mensagem {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: 20px;
+    color: #e74c3c; /* Cor para as mensagens de erro/feedback */
+}
+
+/*
+    --------------------------------------------------------------------------------------
+    Ajustes para Responsividade
+    --------------------------------------------------------------------------------------
+*/
+@media (max-width: 600px) {
+    .jogo-container {
+        padding: 20px;
+    }
+    h1 {
+        font-size: 2em;
+    }
+}
